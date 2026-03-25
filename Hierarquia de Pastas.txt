@@ -1,0 +1,11 @@
+C:\Users\Ana Luiza> cd Documents
+
+C:\Users\Ana Luiza\Documents> cd Projetos
+
+C:\Users\Ana Luiza\Documents\Projetos> cd Exercicios
+
+C:\Users\Ana Luiza\Documents\Projetos\Exercicios> cd Logica
+
+C:\Users\Ana Luiza\Documents\Projetos\Exercicios\Logica> cd ..\..
+
+C:\Users\Ana Luiza\Documents\Projetos> 

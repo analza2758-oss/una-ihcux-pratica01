@@ -1,0 +1,17 @@
+C:\Users\Ana Luiza> cd Documents
+
+C:\Users\Ana Luiza\Documents> cd OlaMundo
+
+C:\Users\Ana Luiza\Documents\OlaMundo> dir
+ O volume na unidade C não tem nome.
+ O Número de Série do Volume é CAF3-4DA6
+
+ Pasta de C:\Users\Ana Luiza\Documents\OlaMundo
+
+22/03/2026  13:11    <DIR>          .
+23/03/2026  15:12    <DIR>          ..
+22/03/2026  13:11                 0 OlaMundo.java
+               1 arquivo(s)              0 bytes
+               2 pasta(s)   449.308.868.608 bytes disponíveis
+
+C:\Users\Ana Luiza\Documents\OlaMundo>
